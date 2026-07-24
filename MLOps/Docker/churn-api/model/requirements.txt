@@ -1,0 +1,9 @@
+mlflow==3.14.0
+numpy==2.3.4
+pandas==2.3.3
+psutil==7.1.1
+pyarrow==24.0.0
+pytest==9.0.3
+scikit-learn==1.7.2
+scipy==1.16.2
+skops==0.14.0

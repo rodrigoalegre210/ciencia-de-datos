@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# MLflow
+mlruns/
+mlartifacts/
+
+# Modelos y datos pesados
+*.pkl
+*.joblib
+*.h5
+*.onnx
+data/
+
+# Entorno
+.env
+*.log
+
+# Sistema
+.DS_Store
+Thumbs.db
